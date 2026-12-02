@@ -1,5 +1,9 @@
 # 🎯 YACareerOps
 
+<p align="center">
+  <img src="assets/yacareerops-hero.gif" alt="YACareerOps animated hero: a local dashboard scores verified roles and builds human-approved application packages" width="100%">
+</p>
+
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![SemVer](https://img.shields.io/badge/version-2.4.0-emerald.svg)](https://semver.org/)
